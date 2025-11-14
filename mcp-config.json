@@ -1,0 +1,14 @@
+{
+  "name": "wsl-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for intelligent WSL management with .NET 10, AI agents, and Windows ML",
+  "mcpServers": {
+    "wsl-manager": {
+      "command": "dotnet",
+      "args": ["run", "--project", "d:/wsl-mcp-agent/WslMcpServer.csproj"],
+      "env": {
+        "DOTNET_ENVIRONMENT": "Production"
+      }
+    }
+  }
+}
